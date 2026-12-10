@@ -1,0 +1,15 @@
+# Compiled output
+bin/
+out/
+*.class
+
+# Data created while the program runs (delete bank-data.dat to reset the sample data)
+bank-data.dat
+bank-data.dat.bad
+bank-data.dat.tmp
+
+# Editors and operating systems
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
